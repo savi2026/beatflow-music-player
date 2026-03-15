@@ -361,12 +361,7 @@ div.pl-card:hover{
   margin-left: auto;
 }
 
-/* ── Now Playing ── */
-/* .now-playing {
-  width: 260px;
-  flex-shrink: 0;
-  
-} */
+
 .now-playing {
   width: 260px;
   flex-shrink: 0;
@@ -375,11 +370,11 @@ div.pl-card:hover{
   max-height: 100%;
 }
 
-/* .tracks {
-  display: flex;
-  flex-direction: column;
-  gap: 4px;
-} */
+.track.active{
+background: rgba(59,130,246,0.3);
+border-left:3px solid #3b82f6;
+}
+
 .tracks {
   display: flex;
   flex-direction: column;
@@ -563,4 +558,28 @@ div.pl-card:hover{
   height: 100%;
   background: #3b82f6;
   border-radius: 2px;
+}
+
+@media (max-width:900px){
+
+.app{
+grid-template-columns:1fr;
+}
+
+.sidebar{
+display:none;
+}
+
+.content{
+flex-direction:column;
+}
+
+.now-playing{
+width:100%;
+}
+
+.playlists{
+grid-template-columns:repeat(2,1fr);
+}
+
 }
